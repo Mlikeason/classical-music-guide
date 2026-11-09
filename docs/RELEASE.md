@@ -1,5 +1,20 @@
 # 发布交付记录
 
+## 2026-11-09：1.0.1 图标更新
+
+**已提交 Apple 审核：1.0.1（Build 4）。** Apple 显示“已提交 1 个项目”；审核通过后自动发布。[本次审核提交](https://appstoreconnect.apple.com/apps/6832264137/distribution/reviewsubmissions/details/633f2ce0-95e4-425c-899a-d41dc8185d8b)。
+
+- App Store Connect 已显示 1.0.0 为“可分发”；下方 2026-11-08 的首发送审状态保留为历史记录。
+- 1.0.1（Build 4）采用用户提供的 1024×1024 黑底金色银杏叶乐谱图。原始 JPG 保存在 `ios/AppIconSource/ginkgo-music.jpg`，与 `IMG_4214.JPG` 的 SHA-256 一致：`15a1d231d3e3dc71507d0932327323f7aba0c83720298930587653c9b806a76f`。
+- `scripts/prepare-app-icon.sh` 将原图转换为同尺寸、不含 alpha 通道的 PNG。未裁剪、重新绘制或更改构图；工程生成器与 Xcode 工程版本同步为 1.0.1（4）。
+- Release 签名归档已成功，`codesign --verify --deep --strict` 通过；归档内 Bundle ID、版本和构建号已核对。归档为 `build/ClassicalGuide-Build4.xcarchive`，日志为 `build/build4-archive.log`。
+- App Store Connect 已创建 1.0.1，更新说明为“更新应用图标：以金色银杏叶与乐谱，迎接每一次聆听。”。保留现有商店截图和审核通过后自动发布设置。
+- Build 4 已成功上传，`build/build4-upload.log` 显示 `Upload succeeded` / `EXPORT SUCCEEDED`；Apple 已完成处理，并关联到 1.0.1。构建 ID：`eb4cf300-0ed1-4296-9fb7-c2baa3361d92`。
+- 已在 Apple 的 App 图标预览中核对银杏叶乐谱图，凭据为 `build/app-store-build4-icon.png`。送审完整性检查通过后，已完成最终“提交以供审核”，提交 ID：`633f2ce0-95e4-425c-899a-d41dc8185d8b`，成功凭据为 `build/app-store-build4-submitted.png`。这表示送审成功，仍须等待审核结果。
+- 本次仅更改图标、版本号和相关发布文档；完成 Release 签名归档、代码签名验证、图标尺寸和不透明性核对及 Apple 上传处理验证，未重跑功能 UI 测试。
+
+## 2026-11-08：1.0.0 首发交付（历史记录）
+
 日期：2026-11-08。产品：古典指南 1.0.0。开发者署名：Zhu Hong。支持邮箱：zivzhu@gmail.com。用户确认：免费、无广告、无内购；目标包含中国大陆的尽可能全球发行。
 
 **已提交 Apple 审核：1.0.0（Build 3）。** Apple 页面显示“已提交 1 个项目”。[本次审核提交](https://appstoreconnect.apple.com/apps/6832264137/distribution/reviewsubmissions/details/fbbda4f0-b2cf-4924-9401-2352dd7d4d7d)，提交凭据为 `build/app-store-build3-submitted.jpg`。审核尚未完成，当前配置为审核通过后手动发布。
