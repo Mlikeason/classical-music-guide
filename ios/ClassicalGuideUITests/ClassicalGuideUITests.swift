@@ -108,6 +108,35 @@ final class ClassicalGuideUITests: XCTestCase {
         XCTAssertGreaterThanOrEqual(app.buttons["openSettings"].frame.minX, fold)
         saveScreenshot("Home-TwoPane-zh")
     }
+    /// App Store screenshots. Language comes from TEST_RUNNER_STORE_LANG (zh/en); TEST_RUNNER_STORE_LANDSCAPE=1 rotates first (iPad).
+    @MainActor func testStoreScreenshots() throws {
+        let env = ProcessInfo.processInfo.environment
+        let en = env["STORE_LANG"] == "en"
+        if env["STORE_LANDSCAPE"] == "1" { XCUIDevice.shared.orientation = .landscapeLeft }
+        defer { XCUIDevice.shared.orientation = .portrait }
+        let app = XCUIApplication()
+        app.launchArguments = ["-ui-testing", "-reset-ui-testing", "-seed-listened", "7",
+                               "-AppleLanguages", en ? "(en)" : "(zh-Hans)", "-AppleLocale", en ? "en_US" : "zh_CN"]
+        app.launch()
+        XCTAssertTrue(app.buttons["nextWork"].waitForExistence(timeout: 10))
+        Thread.sleep(forTimeInterval: 1.5)
+        saveScreenshot("Store-1-Home")
+        app.buttons["nextWork"].tap()
+        XCTAssertTrue(app.buttons["toggleListened"].waitForExistence(timeout: 5))
+        Thread.sleep(forTimeInterval: 1.0)
+        saveScreenshot("Store-2-Work")
+        app.terminate()
+        app.launchArguments.removeAll { $0 == "-reset-ui-testing" }
+        app.launch()
+        XCTAssertTrue(app.buttons["nextWork"].waitForExistence(timeout: 10))
+        let open = app.buttons["openCollection"]
+        if open.exists && open.isHittable { open.tap() } else { tab(en ? "My Listening" : "我的", in: app).tap() }
+        let listened = app.segmentedControls.buttons[en ? "Listened" : "已听"]
+        XCTAssertTrue(listened.waitForExistence(timeout: 5))
+        listened.tap()
+        Thread.sleep(forTimeInterval: 1.0)
+        saveScreenshot("Store-3-Collection")
+    }
     /// iOS 26+ may float the tab bar (no TabBar element); fall back to the tab button itself.
     @MainActor private func tab(_ name: String, in app: XCUIApplication) -> XCUIElement {
         let classic = app.tabBars.buttons[name]

@@ -1,0 +1,88 @@
+Overture 1.1 (build 5) — App Store Connect metadata
+Price, territories (175), age rating (4+), App Privacy ("Data Not Collected"), categories (Music / Education), content rights, URLs and copyright: unchanged.
+
+==================== zh-Hans (primary) ====================
+App 名称
+Overture
+
+副标题
+28 首经典，开启你的聆听旅程
+
+推广文本
+从一首喜欢的旋律开始。循序探索 28 首古典作品，用聆听提示、收藏与笔记，留下自己的音乐发现。
+
+描述
+不必先懂乐理，也可以走进古典音乐。
+
+Overture 把 28 首作品整理为五段循序渐进的聆听旅程：从熟悉的旋律，到完整作品、不同风格、深度聆听与室内乐。每首作品都有介绍、三条聆听提示与录音探索建议，让你知道这一遍可以留意什么。
+
+• 按自己的节奏学习：标记已听作品，查看每一段旅程的进度。
+• 找到想听的声音：搜索中文或英文作品名、作曲家和演奏者，按时长与作曲家筛选。
+• 记住心动的瞬间：收藏作品，写下聆听笔记，随时回看。
+• 离线阅读：导览、作曲家资料与速度术语无需联网即可查看。
+• 自己保管记录：导出 JSON 备份，换机时合并导入，也可在设置中清除本机记录。
+• 中文与英文界面：默认跟随系统语言，可在设置中切换。
+• 适合 iPhone、iPhone Duo 与 iPad，支持深色模式和系统动态字体。
+
+App 无需登录，不含广告或追踪 SDK，不提供账号或自动云同步。
+
+音乐通过外部链接跳转 Apple Music 搜索。App 不内置音频、不提供音乐下载；播放条件、订阅需求与曲目供应以当地音乐服务为准。作品时长为约数，录音推荐供探索与比较。
+
+开发者：Zhu Hong
+支持：zivzhu@gmail.com
+官网：https://zhuhong.me/classical-guide/
+
+关键词
+古典音乐,入门,聆听,作曲家,交响曲,钢琴,音乐欣赏,学习,笔记,收藏,协奏曲
+
+此版本的新增内容
+• 全新设计：为 iPhone Duo 重新排版的首页与聆听路线。
+• 新增英文界面：默认跟随系统语言，可在设置中切换。
+• 全新应用图标。
+
+==================== en-US (new localization) ====================
+Name
+Overture
+
+Subtitle (30 max)
+Your path into classical music
+
+Promotional Text
+Start with a melody you love. Explore 28 classical works step by step, with listening tips, favorites and notes of your own.
+
+Description
+You don't need to read music to get into classical music.
+
+Overture arranges 28 works into a five-stage listening path: from melodies you already know, to complete works, contrasting styles, deeper listening and chamber music. Every work comes with a short introduction, three things to listen for and recording suggestions, so you know what to notice this time through.
+
+• Learn at your own pace: mark works as listened and follow your progress through each stage.
+• Find the sound you want: search titles, composers and performers in English or Chinese, and filter by length or composer.
+• Keep the moments that move you: save works, write listening notes and come back to them anytime.
+• Read offline: guides, composer profiles and tempo terms work without a connection.
+• Your records stay yours: export a JSON backup, merge it on a new device, or erase local data in Settings.
+• English and Chinese: follows your system language, switchable in Settings.
+• Made for iPhone, iPhone Duo and iPad, with Dark Mode and Dynamic Type.
+
+No sign-in, no ads, no tracking SDKs, no accounts or automatic cloud sync.
+
+Music opens as an Apple Music search through an external link. Overture contains no audio and offers no downloads; playback, subscriptions and availability depend on your local music service. Durations are approximate; recording suggestions are for exploration and comparison.
+
+Developer: Zhu Hong
+Support: zivzhu@gmail.com
+Website: https://zhuhong.me/classical-guide/
+
+Keywords (97/100)
+classical,music,beginner,listening,composer,symphony,piano,concerto,learn,journal,notes,orchestra
+
+Support URL: https://zhuhong.me/classical-guide/
+Marketing URL: (same as before, if set)
+
+What's New in This Version
+• A new design, built for iPhone Duo, with a redesigned home and listening path.
+• English is here: Overture follows your system language, or choose one in Settings.
+• A new app icon.
+
+==================== App Review notes (English) ====================
+Overture (formerly listed as 古典指南 / Classical Guide) is a native SwiftUI classical-music learning and personal listening-journal app. Version 1.1 adds a redesigned layout for iPhone Duo, an English interface (Settings > Language: Follow system / 中文 / English) and a new icon. No login or review account is required. All 28 work guides, 20 composer profiles, learning paths and glossary content are bundled for offline use. Reviewers can search for "Moonlight", open the work, bookmark it, mark it as listened, and save a note. These records persist across launches and can be exported/imported as JSON in Settings. Import merges records and preserves existing notes for conflicts. Settings also offers deletion of all local learning data. The Apple Music button opens an external HTTPS search URL and does not stream or download recordings in this app. There are no ads, tracking SDKs, accounts, subscriptions or in-app purchases.
+
+Export compliance: unchanged from 1.0/1.0.1 (no non-exempt encryption; answer as previous builds).
