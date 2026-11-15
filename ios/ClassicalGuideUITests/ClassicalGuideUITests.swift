@@ -26,7 +26,7 @@ final class ClassicalGuideUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["-ui-testing", "-reset-ui-testing", "-AppleLanguages", "(zh-Hans)", "-AppleLocale", "zh_CN"]
         app.launch()
-        XCTAssertTrue(app.staticTexts["听更长的音乐"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.buttons["nextWork"].waitForExistence(timeout: 10))
         saveScreenshot("01-Journey")
         tab("曲库", in: app).tap()
         let search = app.searchFields.firstMatch
@@ -68,24 +68,27 @@ final class ClassicalGuideUITests: XCTestCase {
         app.buttons["清除筛选"].tap()
         XCTAssertTrue(app.staticTexts["四季 · 春"].firstMatch.waitForExistence(timeout: 5))
     }
-    @MainActor func testLanguageToggleSwitchesInstantly() throws {
+    @MainActor func testLanguageSettingAppliesInstantlyAndPersists() throws {
         let app = XCUIApplication()
         app.launchArguments = ["-ui-testing", "-reset-ui-testing", "-AppleLanguages", "(zh-Hans)", "-AppleLocale", "zh_CN"]
         app.launch()
-        XCTAssertTrue(app.staticTexts["听更长的音乐"].waitForExistence(timeout: 10))
-        let toggle = app.buttons["languageToggle"]
-        XCTAssertTrue(toggle.waitForExistence(timeout: 5))
-        toggle.tap()
-        XCTAssertTrue(app.staticTexts["Time for longer music"].waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["Overture"].exists)
+        // Default follows the system language (Chinese here); there is no language switch on home.
+        XCTAssertTrue(app.staticTexts["聆听路线"].waitForExistence(timeout: 10))
+        XCTAssertFalse(app.buttons["languageToggle"].exists)
+        app.buttons["openSettings"].tap()
+        XCTAssertTrue(app.navigationBars["设置"].waitForExistence(timeout: 5))
+        app.buttons["English"].tap()
+        XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
+        saveScreenshot("Settings-English")
+        app.terminate()
+        app.launchArguments.removeAll { $0 == "-reset-ui-testing" }
+        app.launch()
+        XCTAssertTrue(app.staticTexts["Listening path"].waitForExistence(timeout: 10))
         saveScreenshot("Home-English")
         app.buttons["openSettings"].tap()
         XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
-        app.buttons["中文"].tap()
+        app.buttons["Follow system"].tap()
         XCTAssertTrue(app.navigationBars["设置"].waitForExistence(timeout: 5))
-        app.terminate()
-        app.launch()
-        XCTAssertTrue(app.staticTexts["听更长的音乐"].waitForExistence(timeout: 10))
     }
     @MainActor func testWideLayoutSplitsAtTheFold() throws {
         XCUIDevice.shared.orientation = .landscapeLeft
@@ -104,10 +107,6 @@ final class ClassicalGuideUITests: XCTestCase {
         XCTAssertGreaterThanOrEqual(app.buttons["stage-1"].frame.minX, fold)
         XCTAssertGreaterThanOrEqual(app.buttons["openSettings"].frame.minX, fold)
         saveScreenshot("Home-TwoPane-zh")
-        app.buttons["languageToggle"].tap()
-        XCTAssertTrue(app.staticTexts["Time for longer music"].waitForExistence(timeout: 5))
-        saveScreenshot("Home-TwoPane-en")
-        app.buttons["languageToggle"].tap()
     }
     /// iOS 26+ may float the tab bar (no TabBar element); fall back to the tab button itself.
     @MainActor private func tab(_ name: String, in app: XCUIApplication) -> XCUIElement {

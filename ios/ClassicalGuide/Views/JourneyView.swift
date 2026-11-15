@@ -147,17 +147,13 @@ struct JourneyView: View {
 
     private func header(compact: Bool) -> some View {
         HStack(alignment: .center, spacing: 10) {
-            VStack(alignment: .leading, spacing: 2) {
-                Text("Overture")
-                    .font(.system(size: compact ? 24 : 26, weight: .semibold, design: .serif))
-                    .foregroundStyle(GuideTheme.text)
-                    .accessibilityAddTraits(.isHeader)
-                Text(l.t("听更长的音乐", "Time for longer music"))
-                    .font(.caption).foregroundStyle(GuideTheme.dim)
-            }
+            Text("Overture")
+                .font(.system(size: compact ? 24 : 26, weight: .semibold, design: .serif))
+                .foregroundStyle(GuideTheme.text)
+                .accessibilityAddTraits(.isHeader)
+                .accessibilityIdentifier("homeTitle")
             .shadow(color: .black.opacity(compact ? 0.45 : 0), radius: 8, y: 1)
             Spacer(minLength: 8)
-            LanguageToggle()
             NavigationLink { LibraryView(catalog: catalog) } label: { GlassIcon(systemName: "magnifyingglass") }
                 .buttonStyle(.plain)
                 .accessibilityLabel(l.t("曲库与搜索", "Library and search")).accessibilityIdentifier("openLibrary")

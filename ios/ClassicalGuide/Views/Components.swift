@@ -109,35 +109,6 @@ struct SectionEyebrow: View {
     }
 }
 
-/// Compact 中 / EN switch. Tapping flips between the two explicit languages.
-struct LanguageToggle: View {
-    @AppStorage(AppLanguage.storageKey) private var setting = AppLanguage.system
-    @Environment(\.l10n) private var l
-    var body: some View {
-        Button {
-            setting = l.isEnglish ? .zh : .en
-        } label: {
-            HStack(spacing: 0) {
-                segment("中", on: !l.isEnglish)
-                segment("EN", on: l.isEnglish)
-            }
-            .padding(3)
-            .background(.white.opacity(0.10), in: Capsule())
-            .overlay(Capsule().stroke(.white.opacity(0.18), lineWidth: 0.5))
-        }
-        .buttonStyle(.plain)
-        .accessibilityLabel(l.t("切换到英文", "Switch to Chinese"))
-        .accessibilityValue(l.t("当前：中文", "Current: English"))
-        .accessibilityIdentifier("languageToggle")
-    }
-    private func segment(_ text: String, on: Bool) -> some View {
-        Text(text).font(.footnote.weight(.semibold))
-            .frame(minWidth: 30, minHeight: 28).padding(.horizontal, 4)
-            .foregroundStyle(on ? GuideTheme.ink : GuideTheme.dim)
-            .background(on ? GuideTheme.text : .clear, in: Capsule())
-    }
-}
-
 /// Glass circle button used on top of portraits.
 struct GlassIcon: View {
     let systemName: String

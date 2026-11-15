@@ -40,8 +40,8 @@ struct SettingsView: View {
                 .pickerStyle(.inline).labelsHidden()
                 .accessibilityIdentifier("languagePicker")
             } header: { Text(l.t("语言 · Language", "Language · 语言")) } footer: {
-                Text(l.t("切换后立即生效，包括曲目介绍与聆听指引。主屏幕上的 中 / EN 也可随时切换。",
-                         "Changes apply instantly, including piece descriptions and listening guides. You can also switch with 中 / EN on the home screen."))
+                Text(l.t("切换后立即生效，包括曲目介绍与聆听指引。默认跟随系统语言。",
+                         "Changes apply instantly, including piece descriptions and listening guides. By default the app follows your system language."))
             }
             .listRowBackground(GuideTheme.card)
             Section {

@@ -1,5 +1,5 @@
 """Overture app icon: a refinement of the original hand-drawn manuscript-score icon
-(commit 873dd72). Three two-line staff groups with hand-drawn eighth notes, middle group
+(commit 873dd72), recoloured to the app palette: ochre staff and notes on ink. Three two-line staff groups with hand-drawn eighth notes, middle group
 denser; uniform stroke weight, round ends, centred inside the iOS icon grid.
 Usage: python3 overture-score-icon.py [out.png] [--tinted]"""
 import sys, math
@@ -7,8 +7,8 @@ from PIL import Image, ImageDraw
 
 S = 4                         # supersampling
 N = 1024 * S
-RED = (181, 74, 46)           # warmer ochre-red, close to the original #B4462F
-CREAM = (250, 242, 230)
+INK = (18, 16, 14)            # the app's ink background, #12100E (GuideTheme.ink / Paper)
+OCHRE = (201, 147, 63)        # the app's ochre accent, #C9933F (AccentColor)
 W = 24                        # stroke weight at 1024 (original ~20, uneven)
 GAP = 84                      # distance between the two lines of a staff group
 PITCH = 258                   # distance between group tops
@@ -61,7 +61,7 @@ def group(pen, top, dense):
         note(pen, X(.26), bot); pair(pen, X(.62), bot)
 
 def render(out, tinted=False):
-    bg, fg = ((0, 0, 0), (236, 236, 236)) if tinted else (RED, CREAM)
+    bg, fg = ((0, 0, 0), (236, 236, 236)) if tinted else (INK, OCHRE)
     glyph = Image.new('L', (N, N), 0)
     pen = Pen(ImageDraw.Draw(glyph), 255)
     for i, dense in enumerate((False, True, False)):
