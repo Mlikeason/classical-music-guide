@@ -125,4 +125,4 @@ xcodebuild -exportArchive -archivePath build/ClassicalGuide-Build3.xcarchive \
 - 2026-11-15 归档 `build/ClassicalGuide-Build5.xcarchive`，经 `xcodebuild -exportArchive` + `build/UploadOptions.plist` 上传成功（`build/build5-upload.log`：Upload succeeded）。
 - 商店截图由 UI 测试 `testStoreScreenshots` 生成（`TEST_RUNNER_STORE_LANG=zh|en`，iPad 加 `TEST_RUNNER_STORE_LANDSCAPE=1`），输出在 `build/store-1.1/final/`：iPhone 6.9" 1320×2868、iPad 13" 2752×2064（横屏）、iPhone Duo 外屏 1398×2034，各 3 张，zh-Hans 与 en-US。
 - 商店文案（含新增 en-US 本地化与审核备注）：`docs/app-store-1.1.txt`。
-- 注意：生成器脚本尚未包含 Localization.swift / catalog-en.json 等新文件，重新生成工程前需先补齐。
+- 生成器脚本已加入 catalog-en.json 资源；Swift 源文件（含 Localization.swift）按目录自动收录。

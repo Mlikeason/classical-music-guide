@@ -16,7 +16,7 @@ def settings(values): return '{ ' + ' '.join(f'{key} = {q(value)};' for key,valu
 app_sources = sorted((root/'ClassicalGuide').rglob('*.swift'))
 unit_sources = sorted((root/'ClassicalGuideTests').glob('*.swift'))
 ui_sources = sorted((root/'ClassicalGuideUITests').glob('*.swift'))
-resources = [root/'ClassicalGuide/Resources/catalog.json', root/'ClassicalGuide/Resources/PrivacyInfo.xcprivacy', root/'ClassicalGuide/Assets.xcassets']
+resources = [root/'ClassicalGuide/Resources/catalog.json', root/'ClassicalGuide/Resources/catalog-en.json', root/'ClassicalGuide/Resources/PrivacyInfo.xcprivacy', root/'ClassicalGuide/Assets.xcassets']
 groups = []
 phases = {}
 for name, sources, res in [('ClassicalGuide',app_sources,resources),('ClassicalGuideTests',unit_sources,[]),('ClassicalGuideUITests',ui_sources,[])]:
