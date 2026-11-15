@@ -23,8 +23,8 @@ enum BackupError: LocalizedError {
     case invalid, oversized
     var errorDescription: String? {
         switch self {
-        case .invalid: return "这不是兼容的古典指南备份，或其中包含无效曲目。现有记录未改变。"
-        case .oversized: return "备份文件过大。请选择小于 2 MB 的古典指南 JSON 备份。"
+        case .invalid: return Lang.t("这不是兼容的 Overture 备份，或其中包含无效曲目。现有记录未改变。", "This isn't a compatible Overture backup, or it contains unknown pieces. Your current history is unchanged.")
+        case .oversized: return Lang.t("备份文件过大。请选择小于 2 MB 的 Overture JSON 备份。", "The backup file is too large. Choose an Overture JSON backup under 2 MB.")
         }
     }
 }
@@ -44,13 +44,13 @@ enum BackupError: LocalizedError {
         do { snapshot = try JSONDecoder().decode(LearningSnapshot.self, from: data).validated(validIDs: validIDs) }
         catch {
             needsRecovery = true
-            errorMessage = "本机学习记录无法读取，原始数据已保留。请在设置中导入备份，或确认清除后重新开始。"
+            errorMessage = Lang.t("本机学习记录无法读取，原始数据已保留。请在设置中导入备份，或确认清除后重新开始。", "Your listening history on this device couldn't be read. The original data has been kept. Import a backup in Settings, or clear it and start again.")
         }
     }
 
     private func update(_ mutation: (inout LearningSnapshot) -> Void) {
         guard !needsRecovery else {
-            errorMessage = "请先在设置中恢复备份或清除损坏的记录，以免覆盖原始数据。"
+            errorMessage = Lang.t("请先在设置中恢复备份或清除损坏的记录，以免覆盖原始数据。", "First restore a backup or clear the damaged history in Settings, so the original data isn't overwritten.")
             return
         }
         var next = snapshot

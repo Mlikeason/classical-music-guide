@@ -1,0 +1,492 @@
+{
+ "stages": {
+  "1": {
+   "title": "Melodies You Already Know",
+   "subtitle": "Build the habit · You've probably heard most of these"
+  },
+  "2": {
+   "title": "First Complete Works",
+   "subtitle": "Follow how movements tell a story"
+  },
+  "3": {
+   "title": "New Styles and Eras",
+   "subtitle": "Baroque · Impressionism · National schools"
+  },
+  "4": {
+   "title": "Big Works, Deep Listening",
+   "subtitle": "They take patience, and repay it richly"
+  },
+  "5": {
+   "title": "Chamber Music and Solo Works",
+   "subtitle": "The most intimate music, best heard alone and in quiet"
+  }
+ },
+ "composers": {
+  "vivaldi": {
+   "name": "Vivaldi",
+   "era": "Baroque",
+   "biography": "Antonio Vivaldi (1678–1741) was an Italian Baroque composer and violinist, nicknamed “the Red Priest”. His music is full of energy and colour, and he shaped the concerto for generations."
+  },
+  "pachelbel": {
+   "name": "Pachelbel",
+   "era": "Baroque",
+   "biography": "Johann Pachelbel (1653–1706) was a German Baroque composer and organist. His Canon in D is one of the most performed classical pieces in the world."
+  },
+  "beethoven": {
+   "name": "Beethoven",
+   "era": "Classical",
+   "biography": "Ludwig van Beethoven (1770–1827) was a German composer who bridged the Classical and Romantic eras. Completely deaf in his last years, he still wrote the Ninth Symphony, and he is widely regarded as one of the greatest composers in Western music."
+  },
+  "dvorak": {
+   "name": "Dvořák",
+   "era": "Romantic",
+   "biography": "Antonín Dvořák (1841–1904) was a Czech composer and a leading figure of the national schools. As director of the National Conservatory of Music in New York, he wrote the “New World” Symphony, blending American folk idioms with longing for his Bohemian home."
+  },
+  "saintsaens": {
+   "name": "Saint-Saëns",
+   "era": "Romantic",
+   "biography": "Camille Saint-Saëns (1835–1921) was a French composer, organist and pianist. He wrote symphonies, concertos, operas and chamber music; The Carnival of the Animals shows off his rich palette and imagination."
+  },
+  "grieg": {
+   "name": "Grieg",
+   "era": "Romantic",
+   "biography": "Edvard Grieg (1843–1907) was a Norwegian composer and a leading voice of Nordic Romanticism. His music draws on Norwegian folk melodies and is full of nature and northern character."
+  },
+  "mozart": {
+   "name": "Mozart",
+   "era": "Classical",
+   "biography": "Wolfgang Amadeus Mozart (1756–1791) was an Austrian composer and the high point of the Classical style. Composing at five and touring at six, he left more than 600 works in just 35 years — music both beautiful and profound."
+  },
+  "tchaikovsky": {
+   "name": "Tchaikovsky",
+   "era": "Romantic",
+   "biography": "Pyotr Ilyich Tchaikovsky (1840–1893) was a Russian Romantic composer. His music is rich in melody and intense in feeling; his ballets Swan Lake and The Nutcracker are known worldwide."
+  },
+  "mendelssohn": {
+   "name": "Mendelssohn",
+   "era": "Romantic",
+   "biography": "Felix Mendelssohn (1809–1847) was a German Romantic composer and conductor. His music is often bright and elegant. In 1829 he conducted Bach's St Matthew Passion, sparking a revival of Bach's music."
+  },
+  "schubert": {
+   "name": "Schubert",
+   "era": "Romantic",
+   "biography": "Franz Schubert (1797–1828) was an Austrian composer, known as the “king of song”. Before his death at 31 he wrote more than 600 songs and a great deal of instrumental music, with an unmatched gift for melody."
+  },
+  "rachmaninoff": {
+   "name": "Rachmaninoff",
+   "era": "Romantic",
+   "biography": "Sergei Rachmaninoff (1873–1943) was a Russian late-Romantic composer and pianist. Famous for his enormous hand span, he wrote piano concertos known for their sweep and depth of feeling — Romanticism's last great flowering."
+  },
+  "bach": {
+   "name": "J. S. Bach",
+   "era": "Baroque",
+   "biography": "Johann Sebastian Bach (1685–1750) was the great master of German Baroque music, often called “the father of music”. He took counterpoint to its peak; his works are built with architectural precision yet carry deep spiritual power."
+  },
+  "debussy": {
+   "name": "Debussy",
+   "era": "Impressionist",
+   "biography": "Claude Debussy (1862–1918) was a French Impressionist composer. Breaking the traditional rules of harmony, he used music to paint light and atmosphere, and opened up a new musical language for the 20th century."
+  },
+  "smetana": {
+   "name": "Smetana",
+   "era": "Romantic",
+   "biography": "Bedřich Smetana (1824–1884) founded the Czech national school. After losing his hearing completely, he still wrote the cycle of symphonic poems Má vlast (My Homeland); its Vltava has become a symbol of the Czech spirit."
+  },
+  "holst": {
+   "name": "Holst",
+   "era": "20th century",
+   "biography": "Gustav Holst (1874–1934) was an English composer. The Planets is his best-known work: each planet has its own musical character, and the suite has deeply influenced film music."
+  },
+  "mahler": {
+   "name": "Mahler",
+   "era": "Romantic",
+   "biography": "Gustav Mahler (1860–1911) was an Austrian late-Romantic composer and conductor. His symphonies are vast in scale and extreme in emotion, grappling with the ultimate questions of life, death and existence."
+  },
+  "brahms": {
+   "name": "Brahms",
+   "era": "Romantic",
+   "biography": "Johannes Brahms (1833–1897) was a German Romantic composer. Seen as Beethoven's heir, he wrote deep, restrained music that pours Romantic feeling into Classical forms."
+  },
+  "shostakovich": {
+   "name": "Shostakovich",
+   "era": "20th century",
+   "biography": "Dmitri Shostakovich (1906–1975) was a Soviet composer. He kept composing under Stalin's repression; his symphonies are full of irony, defiance and tragedy, and he is one of the most important composers of the 20th century."
+  },
+  "wagner": {
+   "name": "Wagner",
+   "era": "Romantic",
+   "biography": "Richard Wagner (1813–1883) was a German opera reformer. He developed the idea of the “total work of art” (Gesamtkunstwerk); The Ring of the Nibelung, a cycle of four operas lasting some 15 hours, changed the history of music drama."
+  },
+  "chopin": {
+   "name": "Chopin",
+   "era": "Romantic",
+   "biography": "Frédéric Chopin (1810–1849) was a Polish composer and pianist, the “poet of the piano”. Writing almost only for the piano, he pushed its expressive range to the limit; his nocturnes, waltzes and études are timeless."
+  }
+ },
+ "works": {
+  "vivaldi-spring": {
+   "title": "The Four Seasons: Spring",
+   "fullTitle": "The Four Seasons, Op. 8 – Violin Concerto No. 1 in E major, RV 269 “Spring”",
+   "summary": "Bright and joyful — an easy way into the Baroque",
+   "recommendation": "Nigel Kennedy; I Musici (separate recordings)",
+   "performerNote": "Search for Nigel Kennedy and I Musici separately, and compare the solo style and the ensemble sound.",
+   "genre": "Concerto",
+   "listeningGuide": [
+    "Fix the bright opening theme for the full ensemble in your ear, and notice how it keeps returning between the solo passages.",
+    "Listen to the violin's quick replies and imagine birdsong and running water — there's no need to match every note to a picture.",
+    "Listen to all three movements and compare the mood of the slow middle movement with the fast outer ones."
+   ]
+  },
+  "pachelbel-canon": {
+   "title": "Canon in D",
+   "fullTitle": "Canon in D major",
+   "summary": "Over a repeating bass, the melody unfolds layer by layer",
+   "recommendation": "Academy of St Martin in the Fields",
+   "performerNote": "A leading British chamber orchestra, founded by Neville Marriner.",
+   "genre": "Chamber music",
+   "listeningGuide": [
+    "Start by listening to the bass: the same chord pattern repeats again and again.",
+    "Hear the upper parts enter one by one, and pick out the layers built by imitation.",
+    "As the melody grows busier, try to find that original bass loop again."
+   ]
+  },
+  "beethoven-fur-elise": {
+   "title": "Für Elise",
+   "fullTitle": "Bagatelle No. 25 in A minor, WoO 59 “Für Elise”",
+   "summary": "Everyone's first piano lesson",
+   "recommendation": "Daniel Barenboim",
+   "performerNote": "Argentine-Israeli pianist and conductor, an authority on Beethoven.",
+   "genre": "Solo piano",
+   "listeningGuide": [
+    "Remember the opening rocking between two neighbouring notes.",
+    "After the middle sections change colour and dynamics, notice when the familiar theme comes back.",
+    "Compare how two pianists handle tempo and pauses, and hear the same tune take on a different tone of voice."
+   ]
+  },
+  "dvorak-new-world-largo": {
+   "title": "“New World” Symphony: Largo",
+   "fullTitle": "Symphony No. 9 in E minor, Op. 95 “From the New World” – II. Largo",
+   "summary": "A homesick melody, deeply moving",
+   "recommendation": "Karajan / Berliner Philharmoniker",
+   "performerNote": "Herbert von Karajan, one of the most influential conductors of the 20th century, led the Berlin Philharmonic for 35 years.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "Listen to the space the opening brass chords create, then wait for the English horn solo.",
+    "Notice the breathing in the main melody and the pauses at the ends of phrases.",
+    "After the restless middle section, compare how the theme feels when it returns."
+   ]
+  },
+  "saint-saens-swan": {
+   "title": "The Swan",
+   "fullTitle": "The Carnival of the Animals – XIII. The Swan",
+   "summary": "A long cello line over rippling piano",
+   "recommendation": "Yo-Yo Ma",
+   "performerNote": "Yo-Yo Ma, the Chinese-American cellist, is one of the best-known classical musicians of our time.",
+   "genre": "Chamber music",
+   "listeningGuide": [
+    "Listen to the cello's long line and the flowing piano accompaniment separately.",
+    "Notice where the cello seems to take a breath: which notes sound like the end of a sentence?",
+    "On a second listen, follow only the piano and hear how it carries the melody."
+   ]
+  },
+  "grieg-morning": {
+   "title": "Morning Mood",
+   "fullTitle": "Peer Gynt Suite No. 1, Op. 46 – I. Morning Mood",
+   "summary": "Unfolds as naturally as a sunrise",
+   "recommendation": "Karajan / Berliner Philharmoniker",
+   "performerNote": "Herbert von Karajan, one of the most influential conductors of the 20th century, led the Berlin Philharmonic for 35 years.",
+   "genre": "Orchestral",
+   "listeningGuide": [
+    "Hear how the flute and oboe pass the same theme between them.",
+    "Notice the melody spreading from the woodwinds to the whole orchestra.",
+    "Compare the volume and colour of the opening and the climax — there's no need to hear it as a literal landscape."
+   ]
+  },
+  "mozart-symphony-40": {
+   "title": "Symphony No. 40",
+   "fullTitle": "Symphony No. 40 in G minor, K. 550",
+   "summary": "Between urgency and grace: the shape of a Classical symphony",
+   "recommendation": "Karl Böhm / Wiener Philharmoniker",
+   "performerNote": "Austrian conductor, an authority on Mozart and Richard Strauss.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "In the first movement, catch the urgent opening phrase and hear how it is broken up and developed.",
+    "In the slow movement, notice the rhythm that keeps pushing forward beneath the melody.",
+    "Listen to all four movements, and compare the dance-like accents of the third with the rush of the finale."
+   ]
+  },
+  "beethoven-symphony-5": {
+   "title": "Symphony No. 5",
+   "fullTitle": "Symphony No. 5 in C minor, Op. 67",
+   "summary": "Fate knocks at the door — from darkness into light",
+   "recommendation": "Carlos Kleiber / Wiener Philharmoniker",
+   "performerNote": "Called the conductor's conductor: a perfectionist who made few recordings, each one legendary.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "Remember the short-short-short-long rhythm at the start, and try to find it in other parts.",
+    "Don't pause between the third and fourth movements; feel the tension gather.",
+    "Hear how the bright sound of the finale answers the urgency of the opening."
+   ]
+  },
+  "tchaikovsky-piano-concerto-1": {
+   "title": "Piano Concerto No. 1",
+   "fullTitle": "Piano Concerto No. 1 in B-flat minor, Op. 23",
+   "summary": "A grand opening and a fiery dialogue between piano and orchestra",
+   "recommendation": "Argerich / Abbado",
+   "performerNote": "Martha Argerich, the Argentine pianist, with Claudio Abbado, the poetic Italian conductor.",
+   "genre": "Concerto",
+   "listeningGuide": [
+    "Listen to the opening horns and piano chords: here the piano is accompanying the orchestra's melody.",
+    "Notice whether soloist and orchestra are in conversation or driving forward together.",
+    "Compare the lightness of the slow movement with the dance rhythms of the finale."
+   ]
+  },
+  "mendelssohn-violin-concerto": {
+   "title": "Violin Concerto",
+   "fullTitle": "Violin Concerto in E minor, Op. 64",
+   "summary": "Lyrical melody woven with light-footed virtuosity",
+   "recommendation": "Anne-Sophie Mutter",
+   "performerNote": "German violinist, Karajan's protégée, and one of the finest violinists of our time.",
+   "genre": "Concerto",
+   "listeningGuide": [
+    "The violin enters with the theme almost at once — notice how this differs from the usual long orchestral introduction.",
+    "In the first-movement cadenza, hear how double stops and arpeggios keep the music moving.",
+    "Listen to the three movements without a break, and feel the shift from melancholy to lightness."
+   ]
+  },
+  "schubert-unfinished": {
+   "title": "“Unfinished” Symphony",
+   "fullTitle": "Symphony No. 8 in B minor, D. 759 “Unfinished”",
+   "summary": "Only two movements, mysterious and sorrowful",
+   "recommendation": "Carlos Kleiber",
+   "performerNote": "Called the conductor's conductor: a perfectionist who made few recordings, each one legendary.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "Start with the dark introduction in the low strings, and wait for the woodwinds to sing the melody.",
+    "Notice the contrast between the lyrical melodies and the sudden loud outbursts.",
+    "When the second movement ends, note down the overall feeling the two movements leave you with."
+   ]
+  },
+  "rachmaninoff-piano-concerto-2": {
+   "title": "Piano Concerto No. 2",
+   "fullTitle": "Piano Concerto No. 2 in C minor, Op. 18",
+   "summary": "Long melodies and rich harmony: Romanticism at full voice",
+   "recommendation": "Zimerman / Ozawa",
+   "performerNote": "Krystian Zimerman, the Polish pianist, with Seiji Ozawa, the legendary Japanese conductor.",
+   "genre": "Concerto",
+   "listeningGuide": [
+    "Notice how the opening piano chords grow louder, then give way to the orchestra's main melody.",
+    "Hear how the piano's flowing figures and the orchestra's long melodies support each other.",
+    "In the slow movement, find the exchange you like best and listen to it again."
+   ]
+  },
+  "bach-air": {
+   "title": "Air on the G String",
+   "fullTitle": "Orchestral Suite No. 3 in D major, BWV 1068 – II. Air",
+   "summary": "A pure, dignified first step into Bach",
+   "recommendation": "Karl Richter",
+   "performerNote": "German organist and conductor, an authority on Bach.",
+   "genre": "Orchestral",
+   "listeningGuide": [
+    "Listen to the long melody on top while feeling the steady walk of the bass.",
+    "Notice that the string parts don't always move together; each line unfolds on its own.",
+    "This is the Air from an orchestral suite; the familiar name comes from a later arrangement for violin."
+   ]
+  },
+  "bach-cello-prelude": {
+   "title": "Cello Suite No. 1: Prelude",
+   "fullTitle": "Cello Suite No. 1 in G major, BWV 1007 – Prelude",
+   "summary": "A whole universe in one cello",
+   "recommendation": "Yo-Yo Ma",
+   "performerNote": "Yo-Yo Ma, the Chinese-American cellist, is one of the best-known classical musicians of our time.",
+   "genre": "Solo",
+   "listeningGuide": [
+    "What sense of space do the opening broken chords create?",
+    "Notice the harmony changing beneath similar patterns, rather than chasing every note.",
+    "Near the end, listen to the music holding back and pressing on, and feel where it finally lands."
+   ]
+  },
+  "debussy-clair-de-lune": {
+   "title": "Clair de lune",
+   "fullTitle": "Suite bergamasque, L. 75 – III. Clair de lune",
+   "summary": "Impressionism at its best, like a watercolour",
+   "recommendation": "Zimerman",
+   "performerNote": "Krystian Zimerman, the Polish pianist known for his rigour and flawless tone.",
+   "genre": "Solo piano",
+   "listeningGuide": [
+    "First take in the space at the opening, and the silence after each sound fades.",
+    "When the middle section starts to flow faster, compare the layers of bass and melody.",
+    "When the theme returns, listen to how it gradually fades away."
+   ]
+  },
+  "debussy-faun": {
+   "title": "Prelude to the Afternoon of a Faun",
+   "fullTitle": "Prélude à l'après-midi d'un faune, L. 86",
+   "summary": "Let melody and colour draw you into a hazy world of sound",
+   "recommendation": "Karajan / Berliner Philharmoniker",
+   "performerNote": "Herbert von Karajan, one of the most influential conductors of the 20th century, led the Berlin Philharmonic for 35 years.",
+   "genre": "Orchestral",
+   "listeningGuide": [
+    "Remember the wandering flute melody at the start, and don't rush to find a steady beat.",
+    "Listen to the soft exchanges of colour between harp, woodwinds and strings.",
+    "When the melody returns, compare how the instruments around it have changed."
+   ]
+  },
+  "smetana-vltava": {
+   "title": "Vltava (The Moldau)",
+   "fullTitle": "Má vlast – II. Vltava (The Moldau)",
+   "summary": "A river painted in music, vividly pictorial",
+   "recommendation": "Kubelík / Czech Philharmonic",
+   "performerNote": "Rafael Kubelík with the Czech Philharmonic: about as authentic as it gets for their own country's music.",
+   "genre": "Orchestral",
+   "listeningGuide": [
+    "In the rippling woodwind figures, hear the image of flowing water gradually gather.",
+    "Once the main melody appears, notice the contrasting episodes along the way: a dance, nightfall, the rapids.",
+    "When the theme returns at the end, compare its size and power with its first appearance."
+   ]
+  },
+  "holst-jupiter": {
+   "title": "The Planets: Jupiter",
+   "fullTitle": "The Planets, Op. 32 – IV. Jupiter, the Bringer of Jollity",
+   "summary": "Lively dance rhythms and a broad melody at its heart",
+   "recommendation": "Karajan / Berliner Philharmoniker",
+   "performerNote": "Herbert von Karajan, one of the most influential conductors of the 20th century, led the Berlin Philharmonic for 35 years.",
+   "genre": "Orchestral",
+   "listeningGuide": [
+    "Listen to the leaping rhythms at the start and the constantly changing orchestral colours.",
+    "When the broad central melody arrives, feel the change in pace and accent.",
+    "Once you know the central tune, listen for the return of the busy music around it."
+   ]
+  },
+  "beethoven-symphony-9": {
+   "title": "Symphony No. 9 “Choral”",
+   "fullTitle": "Symphony No. 9 in D minor, Op. 125 “Choral”",
+   "summary": "One of the summits of music history",
+   "recommendation": "Furtwängler 1951 Bayreuth",
+   "performerNote": "Wilhelm Furtwängler's 1951 live recording from Bayreuth is one historic version worth comparing.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "Set aside time for the whole work, or get to know it one movement at a time.",
+    "As the finale begins, hear how the low strings answer fragments of the earlier movements.",
+    "Follow the “Ode to Joy” theme as it moves from instruments to voices, from simple to grand."
+   ]
+  },
+  "mahler-resurrection": {
+   "title": "Symphony No. 2 “Resurrection”",
+   "fullTitle": "Symphony No. 2 in C minor “Resurrection”",
+   "summary": "From death to resurrection — the finale will give you goosebumps",
+   "recommendation": "Bernstein / New York Philharmonic",
+   "performerNote": "Leonard Bernstein, the legendary American conductor and composer, known for his passionate style.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "Treat the five movements as one long journey, and feel free to listen in several sittings.",
+    "Notice how the space of the music changes before and after the soloists and chorus enter.",
+    "In the final section, listen past the sheer volume to the layers and the gradual build."
+   ]
+  },
+  "tchaikovsky-pathetique": {
+   "title": "Symphony No. 6 “Pathétique”",
+   "fullTitle": "Symphony No. 6 in B minor, Op. 74 “Pathétique”",
+   "summary": "From fervour to stillness: a symphony that ends with a slow movement",
+   "recommendation": "Mravinsky / Leningrad Philharmonic",
+   "performerNote": "Yevgeny Mravinsky led the Leningrad Philharmonic for 50 years and conducted the premieres of several Shostakovich symphonies.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "In the first movement, compare the dark opening, the lyrical melody and the violent outbursts.",
+    "The second movement has an unusual five-beat lilt; follow it rather than forcing it into three.",
+    "After the triumphant third movement, keep listening into the finale and feel the whole work sink into quiet."
+   ]
+  },
+  "brahms-symphony-4": {
+   "title": "Symphony No. 4",
+   "fullTitle": "Symphony No. 4 in E minor, Op. 98",
+   "summary": "Autumnal music, reserved and profound",
+   "recommendation": "Carlos Kleiber / Wiener Philharmoniker",
+   "performerNote": "Called the conductor's conductor: a perfectionist who made few recordings, each one legendary.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "The opening melody is built from small intervals; notice how they join into long phrases.",
+    "Compare the warmth and brightness of the two middle movements.",
+    "In the finale, built over a repeating foundation, hear how the scoring and mood keep renewing."
+   ]
+  },
+  "shostakovich-symphony-5": {
+   "title": "Symphony No. 5",
+   "fullTitle": "Symphony No. 5 in D minor, Op. 47",
+   "summary": "Tension and lyricism alternate; the finale is open to many readings",
+   "recommendation": "Bernstein / New York Philharmonic",
+   "performerNote": "Leonard Bernstein, the legendary American conductor and composer, known for his passionate style.",
+   "genre": "Symphony",
+   "listeningGuide": [
+    "Listen to the opening strings chasing one another, and to the taut rhythm.",
+    "In the slow movement, notice the long lines in the strings and woodwinds.",
+    "Compare the tempo of the finale across recordings; its mood and meaning can be read in different ways."
+   ]
+  },
+  "wagner-valkyries": {
+   "title": "Ride of the Valkyries",
+   "fullTitle": "Die Walküre, Act III – Ride of the Valkyries",
+   "summary": "Hear this first, then decide whether to take on the whole opera",
+   "recommendation": "Solti / Vienna Philharmonic",
+   "performerNote": "Solti's opera recordings with the Vienna Philharmonic are a good starting point for comparing versions.",
+   "genre": "Opera excerpt",
+   "listeningGuide": [
+    "First listen to the repeating rhythmic figure, then pick out the theme in the brass.",
+    "Notice how the high and low parts stack up into a forward-charging drive.",
+    "This is an excerpt; the full opera adds characters, text and a long story."
+   ]
+  },
+  "beethoven-moonlight": {
+   "title": "“Moonlight” Sonata",
+   "fullTitle": "Piano Sonata No. 14 in C-sharp minor, Op. 27 No. 2 “Moonlight”",
+   "summary": "A still first movement, a stormy third",
+   "recommendation": "Barenboim / Horowitz",
+   "performerNote": "Barenboim focuses on structure, Horowitz on drama — each has its strengths.",
+   "genre": "Solo piano",
+   "listeningGuide": [
+    "In the first movement, listen separately to the bass, the steady triplets and the melody on top.",
+    "The second movement briefly changes the mood; notice its role as a bridge in the whole work.",
+    "In the third movement, speed and force surge; compare the two characters drawn from the same instrument."
+   ]
+  },
+  "chopin-nocturne-9-2": {
+   "title": "Nocturne, Op. 9 No. 2",
+   "fullTitle": "Nocturne in E-flat major, Op. 9 No. 2",
+   "summary": "Chopin's best-loved nocturne",
+   "recommendation": "Rubinstein / Zimerman",
+   "performerNote": "Rubinstein is the gold standard for Chopin; Zimerman is more finely sculpted.",
+   "genre": "Solo piano",
+   "listeningGuide": [
+    "Listen to the swaying left-hand accompaniment and the singing right-hand melody.",
+    "Each time the theme returns, listen for the ornaments growing richer.",
+    "Compare how different pianists handle the pauses and the give-and-take of tempo at the ends of phrases."
+   ]
+  },
+  "schubert-trout": {
+   "title": "“Trout” Quintet",
+   "fullTitle": "Piano Quintet in A major, D. 667 “Trout”",
+   "summary": "The fourth movement's “Trout” variations are playful and charming",
+   "recommendation": "Alfred Brendel",
+   "performerNote": "Austrian pianist known for deeply thoughtful playing; an authority on Schubert and Beethoven.",
+   "genre": "Chamber music",
+   "listeningGuide": [
+    "Notice the extra depth the double bass brings to the low end of this quintet.",
+    "In the fourth movement's theme and variations, hear the melody passed among the instruments.",
+    "Listen to the five instruments in conversation, rather than following only the piano."
+   ]
+  },
+  "beethoven-kreutzer": {
+   "title": "“Kreutzer” Sonata",
+   "fullTitle": "Violin Sonata No. 9 in A major, Op. 47 “Kreutzer”",
+   "summary": "Tolstoy wrote a whole novella about it",
+   "recommendation": "Perlman / Argerich",
+   "performerNote": "Itzhak Perlman, the Israeli violin master; his partnership with Argerich throws off sparks.",
+   "genre": "Chamber music",
+   "listeningGuide": [
+    "In the slow introduction, listen to violin and piano taking turns.",
+    "Once the fast section begins, notice the evenly matched contest between the two instruments.",
+    "What intimacy or tension do the variations of the second movement and the drive of the finale bring?"
+   ]
+  }
+ }
+}

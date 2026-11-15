@@ -78,7 +78,7 @@ struct Catalog: Codable {
 
 enum CatalogError: LocalizedError {
     case missingResource, invalidCatalog
-    var errorDescription: String? { "曲库未能完整载入。请重新安装 App；你的导出备份可用于恢复学习记录。" }
+    var errorDescription: String? { Lang.t("曲库未能完整载入。请重新安装 App；你的导出备份可用于恢复学习记录。", "The music catalogue could not be loaded. Please reinstall the app; an exported backup can restore your listening history.") }
 }
 
 enum WorkFilter: String, CaseIterable, Identifiable {

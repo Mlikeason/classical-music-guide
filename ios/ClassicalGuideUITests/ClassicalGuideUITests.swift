@@ -28,7 +28,7 @@ final class ClassicalGuideUITests: XCTestCase {
         app.launch()
         XCTAssertTrue(app.staticTexts["听更长的音乐"].waitForExistence(timeout: 10))
         saveScreenshot("01-Journey")
-        app.tabBars.buttons["曲库"].tap()
+        tab("曲库", in: app).tap()
         let search = app.searchFields.firstMatch
         XCTAssertTrue(search.waitForExistence(timeout: 5))
         search.tap(); search.typeText("Moonlight")
@@ -51,7 +51,7 @@ final class ClassicalGuideUITests: XCTestCase {
         app.terminate()
         app.launchArguments.removeAll { $0 == "-reset-ui-testing" }
         app.launch()
-        app.tabBars.buttons["我的"].tap()
+        tab("我的", in: app).tap()
         XCTAssertTrue(app.staticTexts["月光奏鸣曲"].firstMatch.waitForExistence(timeout: 5))
         app.segmentedControls.buttons["笔记"].tap()
         XCTAssertTrue(app.staticTexts["Listen to the quiet opening again."].waitForExistence(timeout: 5))
@@ -61,12 +61,59 @@ final class ClassicalGuideUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["-ui-testing", "-reset-ui-testing", "-AppleLanguages", "(zh-Hans)", "-AppleLocale", "zh_CN"]
         app.launch()
-        app.tabBars.buttons["曲库"].tap()
+        tab("曲库", in: app).tap()
         let search = app.searchFields.firstMatch
         search.tap(); search.typeText("zzzzzz")
         XCTAssertTrue(app.staticTexts["没有找到作品"].waitForExistence(timeout: 5))
         app.buttons["清除筛选"].tap()
         XCTAssertTrue(app.staticTexts["四季 · 春"].firstMatch.waitForExistence(timeout: 5))
+    }
+    @MainActor func testLanguageToggleSwitchesInstantly() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["-ui-testing", "-reset-ui-testing", "-AppleLanguages", "(zh-Hans)", "-AppleLocale", "zh_CN"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["听更长的音乐"].waitForExistence(timeout: 10))
+        let toggle = app.buttons["languageToggle"]
+        XCTAssertTrue(toggle.waitForExistence(timeout: 5))
+        toggle.tap()
+        XCTAssertTrue(app.staticTexts["Time for longer music"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Overture"].exists)
+        saveScreenshot("Home-English")
+        app.buttons["openSettings"].tap()
+        XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
+        app.buttons["中文"].tap()
+        XCTAssertTrue(app.navigationBars["设置"].waitForExistence(timeout: 5))
+        app.terminate()
+        app.launch()
+        XCTAssertTrue(app.staticTexts["听更长的音乐"].waitForExistence(timeout: 10))
+    }
+    @MainActor func testWideLayoutSplitsAtTheFold() throws {
+        XCUIDevice.shared.orientation = .landscapeLeft
+        defer { XCUIDevice.shared.orientation = .portrait }
+        let app = XCUIApplication()
+        app.launchArguments = ["-ui-testing", "-reset-ui-testing", "-seed-listened", "7", "-AppleLanguages", "(zh-Hans)", "-AppleLocale", "zh_CN"]
+        app.launch()
+        let next = app.buttons["nextWork"]
+        XCTAssertTrue(next.waitForExistence(timeout: 10))
+        let window = app.windows.firstMatch.frame
+        try XCTSkipUnless(window.width > window.height, "This simulator did not rotate; the two-pane layout needs a landscape window")
+        XCTAssertTrue(app.buttons["openCollection"].waitForExistence(timeout: 5), "Wide layout should be active in landscape")
+        let fold = window.midX
+        XCTAssertLessThanOrEqual(next.frame.maxX, fold)
+        XCTAssertLessThanOrEqual(app.buttons["heroListened"].frame.maxX, fold)
+        XCTAssertGreaterThanOrEqual(app.buttons["stage-1"].frame.minX, fold)
+        XCTAssertGreaterThanOrEqual(app.buttons["openSettings"].frame.minX, fold)
+        saveScreenshot("Home-TwoPane-zh")
+        app.buttons["languageToggle"].tap()
+        XCTAssertTrue(app.staticTexts["Time for longer music"].waitForExistence(timeout: 5))
+        saveScreenshot("Home-TwoPane-en")
+        app.buttons["languageToggle"].tap()
+    }
+    /// iOS 26+ may float the tab bar (no TabBar element); fall back to the tab button itself.
+    @MainActor private func tab(_ name: String, in app: XCUIApplication) -> XCUIElement {
+        let classic = app.tabBars.buttons[name]
+        if classic.waitForExistence(timeout: 2) { return classic }
+        return app.buttons.matching(NSPredicate(format: "label == %@", name)).firstMatch
     }
     @MainActor private func reveal(_ element: XCUIElement, in app: XCUIApplication) {
         for _ in 0..<12 {
